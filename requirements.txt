@@ -1,0 +1,18 @@
+# Anthropic Integration
+langchain-anthropic
+
+#Google Gemini Integration
+langchain-google-genai
+google-generativeai
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+#environtment variables
+python-dotenv
+
+#Machine Learning Utilities
+numpy
+scikit-learn
